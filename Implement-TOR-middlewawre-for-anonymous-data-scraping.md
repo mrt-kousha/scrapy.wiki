@@ -89,5 +89,7 @@ we need one more thing in settings. set HTTP_PROXY variable,
 	
 	`HTTP_PROXY = 'http://127.0.0.1:8118'`
 
-run test_ip spider to see how your ip,
+run test_ip spider to see how your ip
+
+
 Good Luck
