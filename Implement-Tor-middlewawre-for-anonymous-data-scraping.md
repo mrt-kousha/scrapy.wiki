@@ -19,7 +19,7 @@ This isn't scrapy tutorial
 		ControlPort 9051
 		HashedControlPassword **hash
 	
-	You can use this command to hide the password you need:
+	You can use this command to get hash from your password-string:
 	
 		tor --hash-password yourpassword
 	
