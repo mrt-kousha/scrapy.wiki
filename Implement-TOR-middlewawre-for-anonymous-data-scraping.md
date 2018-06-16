@@ -16,14 +16,12 @@ This isn't scrapy tutorial
 
 	you need add two directive to /etc/tor/torrc file:
 
-		`ControlPort 9051`
-		`HashedControlPassword **hash`
+		ControlPort 9051
+		HashedControlPassword **hash
 	
-
 	You can use this command to hide the password you need:
 	
-		`tor --hash-password yourpassword`
-	
+		tor --hash-password yourpassword
 	
 	you will see a string like this : `16:C27F9535B4F417F96064BD3762593271BA9B883AAC42888CFB86B0EBA7`
 
@@ -31,7 +29,7 @@ This isn't scrapy tutorial
 	
 	restart Tor service
 
-	`sudo systemctl restart tor`
+	sudo systemctl restart tor
 
 Now the TorService is waiting for your command Sir!:D
 
@@ -43,6 +41,7 @@ Now the TorService is waiting for your command Sir!:D
 
 3.After installing and preparing the tools we create scrapy project, I changed the project structure for more training and more efficiency and ease of training
 	changes : 
+
 		mkdir middlewares
 		mv middlewares.py -> middlwares/
 		
