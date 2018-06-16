@@ -35,7 +35,7 @@ Now the TorService is waiting for your command Sir!:D
 
 	`os.system("""(echo authenticate '"yourpassowrd"'; echo signal newnym; echo quit) | nc localhost 9051""")`
 	
-	and replace yourpassword with your password :D
+and replace yourpassword with your password :D
 
 3.After installing and preparing the tools we create scrapy project, I changed the project structure for more efficiency and ease of training
 	changes : 
