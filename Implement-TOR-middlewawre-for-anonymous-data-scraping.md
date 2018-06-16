@@ -2,7 +2,7 @@ GOD BLESS ME :D
 Please use it in the right way.
 
 ### NOTE THAT:
-Before this tutorial, go ahead to get acquainted with the scrapy documentations.
+Before this tutorial, go ahead with the scrapy documentations.
 
 		SCRAPY DOCUMANTATION: "https://doc.scrapy.org/en/latest/"
 
