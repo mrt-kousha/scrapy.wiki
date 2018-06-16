@@ -12,28 +12,28 @@ This isn't scrapy tutorial
 1.You must install the nc program and Tor service on your GNU Linux operating system,After that and change /etc/tor/torrc,add control port and password to it.
 *install privoxy for having HTTP and HTTPS over torSOCKS5
 
-	### UBUNTU GUIDE:
+**UBUNTU GUIDE:**
 
-		you need add two directive to /etc/tor/torrc file:
+	you need add two directive to /etc/tor/torrc file:
 
 		`ControlPort 9051`
 		`HashedControlPassword **hash`
 	
 
-		You can use this command to hide the password you need:
+	You can use this command to hide the password you need:
 	
 		`tor --hash-password yourpassword`
 	
 	
-		you will see a string like this : `16:C27F9535B4F417F96064BD3762593271BA9B883AAC42888CFB86B0EBA7`
+	you will see a string like this : `16:C27F9535B4F417F96064BD3762593271BA9B883AAC42888CFB86B0EBA7`
 
-		Copy this text and place it instead of the **hash in front of the `HahedControlPassword` directive
+	Copy this text and place it instead of the **hash in front of the `HahedControlPassword` directive
 	
-		restart Tor service
+	restart Tor service
 
-		`sudo systemctl restart tor`
+	`sudo systemctl restart tor`
 
-	Now the TorService is waiting for your command Sir!:D
+Now the TorService is waiting for your command Sir!:D
 
 2.then open Tor.py in middleware section Find the line containing this command
 
