@@ -39,7 +39,7 @@ Now the TorService is waiting for your command Sir!:D
 	
 	and replace yourpassword with your yourpassword :D
 
-3.After installing and preparing the tools we create scrapy project, I changed the project structure for more training and more efficiency and ease of training
+3.After installing and preparing the tools we create scrapy project, I changed the project structure for more efficiency and ease of training
 	changes : 
 
 		mkdir middlewares
