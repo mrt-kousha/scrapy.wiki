@@ -85,7 +85,7 @@ change settings.py: uncomment DOWNLOADER_MIDDLEWARES section and add Tor middlew
 	   `'tutorial.middlewares.Tor.TorMiddleware': 100,	`
 	`}`
 
-we need one more thing in settings. set HTTP_PROXY variable,
+we need one more thing in settings.py set HTTP_PROXY variable,
 	
 	`HTTP_PROXY = 'http://127.0.0.1:8118'`
 
