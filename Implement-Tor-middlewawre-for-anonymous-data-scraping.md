@@ -75,6 +75,6 @@ and replace yourpassword with your password :D
 	
 	`HTTP_PROXY = 'http://127.0.0.1:8118'`
 
-6.Run test_ip spider to see how your ip
+6.Run test_ip spider to see how your ip changes
 
 Good Luck
