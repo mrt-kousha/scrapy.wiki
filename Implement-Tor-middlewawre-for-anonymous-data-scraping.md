@@ -68,10 +68,10 @@ and replace yourpassword with your password :D
  like this:
 
 	`DOWNLOADER_MIDDLEWARES = {`
-	   `'tutorial.middlewares.Tor.TorMiddleware': 100,	`
+	   `'tutorial.middlewares.Tor.TorMiddleware': 100,`
 	`}`
 
-5.We need one more thing in settings.py set HTTP_PROXY variable,
+5.We need one more thing in settings.py set HTTP_PROXY variable
 	
 	`HTTP_PROXY = 'http://127.0.0.1:8118'`
 
