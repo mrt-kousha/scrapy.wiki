@@ -4,7 +4,7 @@ Please use it in the right way.
 ### NOTE THAT:
 Before this tutorial, go ahead with the scrapy documentations.
 
-		[SCRAPY DOCUMANTATION](https://doc.scrapy.org/en/latest/)
+	[SCRAPY_DOCUMANTATION](https://doc.scrapy.org/en/latest/)
 
 This isn't scrapy tutorial
 
