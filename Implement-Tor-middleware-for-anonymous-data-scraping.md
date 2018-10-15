@@ -9,8 +9,9 @@ Before this tutorial, go ahead with the scrapy documentations.
 This isn't scrapy tutorial
 
 
-1.You must install the `nc`(netcat) and Tor service on your GNU Linux operating system, and edit /etc/tor/torrc, add control port and password to it.
-*install privoxy for having HTTP and HTTPS over TorSOCKS
+1.You must install the `nc`(netcat) and Tor service on your GNU Linux operating system, and edit `/etc/tor/torrc`, add control port and password to it.
+
+**install privoxy for having HTTP and HTTPS over TorSOCKS**
 
 **UBUNTU GUIDE:**
 
@@ -23,7 +24,7 @@ This isn't scrapy tutorial
 	
 		tor --hash-password yourpassword
 	
-	You will see a string like this : `16:C27F9535B4F417F96064BD3762593271BA9B883AAC42888CFB86B0EBA7`
+	You will see a string like this : 16:C27F9535B4F417F96064BD3762593271BA9B883AAC42888CFB86B0EBA7
 
 	Copy this text and place it instead of the **hash in front of the `HahedControlPassword` directive
 	
@@ -33,7 +34,7 @@ Now the TorService is waiting for your command Sir!:D
 
 2.Then open Tor.py in middleware section Find the line containing this command
 
-	`os.system("""(echo authenticate '"yourpassowrd"'; echo signal newnym; echo quit) | nc localhost 9051""")`
+	os.system("""(echo authenticate '"yourpassowrd"'; echo signal newnym; echo quit) | nc localhost 9051""")
 	
 and replace yourpassword with your password :D
 
@@ -67,13 +68,13 @@ and replace yourpassword with your password :D
 4.Change settings.py: uncomment DOWNLOADER_MIDDLEWARES section and add Tor middleware address
  like this:
 
-	`DOWNLOADER_MIDDLEWARES = {`
-	   `'tutorial.middlewares.Tor.TorMiddleware': 100,`
-	`}`
+	DOWNLOADER_MIDDLEWARES = {
+	   'tutorial.middlewares.Tor.TorMiddleware': 100,
+	}
 
 5.We need one more thing in settings.py set HTTP_PROXY variable
 	
-	`HTTP_PROXY = 'http://127.0.0.1:8118'`
+	HTTP_PROXY = 'http://127.0.0.1:8118'
 
 6.Run test_ip spider to see how your ip changes
 
