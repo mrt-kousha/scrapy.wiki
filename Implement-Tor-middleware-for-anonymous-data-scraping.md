@@ -66,11 +66,11 @@ and replace yourpassword with your password :D.
 
 4. Change settings.py: uncomment `DOWNLOADER_MIDDLEWARES` section and add the Tor middleware address
  like this:
-
+```
 	DOWNLOADER_MIDDLEWARES = {
 	   'tutorial.middlewares.Tor.TorMiddleware': 100,
 	}
-
+```
 5. We need one more thing in settings.py which is setting HTTP_PROXY variable.
 	
 	HTTP_PROXY = 'http://127.0.0.1:8118'
