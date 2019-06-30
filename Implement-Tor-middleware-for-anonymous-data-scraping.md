@@ -25,7 +25,7 @@ You can use this command to get the hash from your password-string:
 	
 You will see a string like this : 16:C27F9535B4F417F96064BD3762593271BA9B883AAC42888CFB86B0EBA7
 
-Copy this text and place it instead of the **hash in front of the `HahedControlPassword` directive.
+Copy this text and place it instead of the **hash in front of the `HashedControlPassword` directive.
 	
 Restart the Tor service.
 
@@ -64,7 +64,7 @@ and replace yourpassword with your password :D.
 			    ├── __init__.py
 			    └── __pycache__
 
-4. Change settings.py: uncomment DOWNLOADER_MIDDLEWARES section and add the Tor middleware address
+4. Change settings.py: uncomment `DOWNLOADER_MIDDLEWARES` section and add the Tor middleware address
  like this:
 
 	DOWNLOADER_MIDDLEWARES = {
