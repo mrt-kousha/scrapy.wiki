@@ -14,20 +14,20 @@ This isn't a scrapy tutorial
 
 **UBUNTU GUIDE:**
 
-	You need to add two directives to the /etc/tor/torrc file:
+You need to add two directives to the /etc/tor/torrc file:
 
-		ControlPort 9051
-		HashedControlPassword **hash
+	ControlPort 9051
+	HashedControlPassword **hash
 	
-	You can use this command to get the hash from your password-string:
+You can use this command to get the hash from your password-string:
 	
-		tor --hash-password yourpassword
+	tor --hash-password yourpassword
 	
-	You will see a string like this : 16:C27F9535B4F417F96064BD3762593271BA9B883AAC42888CFB86B0EBA7
+You will see a string like this : 16:C27F9535B4F417F96064BD3762593271BA9B883AAC42888CFB86B0EBA7
 
-	Copy this text and place it instead of the **hash in front of the `HahedControlPassword` directive
+Copy this text and place it instead of the **hash in front of the `HahedControlPassword` directive
 	
-	restart Tor service
+Restart the Tor service.
 
 Now the TorService is waiting for your command Sir!:D
 
