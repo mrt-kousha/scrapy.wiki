@@ -1,4 +1,3 @@
-GOD BLESS ME :D
 Please use it in the right way.
 
 ### NOTE THAT:
