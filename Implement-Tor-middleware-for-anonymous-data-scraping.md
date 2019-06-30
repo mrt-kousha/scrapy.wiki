@@ -39,15 +39,15 @@ and replace yourpassword with your password :D.
 
 3. After installing and preparing the tools we create the scrapy project, I changed the project structure for more efficiency and ease of training.
 	changes: 
-
+```
 		mkdir middlewares
 		mv middlewares.py -> middlwares/
 		
 		mkdir pipelines
 		mv pipelines.py -> pipelines/
-
+```
 		final structure:
-
+```
 		└── tutorial
 		    ├── scrapy.cfg
 		    └── tutorial
@@ -63,7 +63,7 @@ and replace yourpassword with your password :D.
 			└── spiders
 			    ├── __init__.py
 			    └── __pycache__
-
+```
 4. Change settings.py: uncomment `DOWNLOADER_MIDDLEWARES` section and add the Tor middleware address
  like this:
 ```
@@ -71,10 +71,10 @@ and replace yourpassword with your password :D.
 	   'tutorial.middlewares.Tor.TorMiddleware': 100,
 	}
 ```
-5. We need one more thing in settings.py which is setting HTTP_PROXY variable.
-	
+5. We need one more thing in `settings.py` which is setting `HTTP_PROXY` variable.
+```	
 	HTTP_PROXY = 'http://127.0.0.1:8118'
-
-6. Run the test_ip spider to see how your IP changes.
+```
+6. Run the `test_ip` spider to see how your IP changes.
 
 Good Luck
